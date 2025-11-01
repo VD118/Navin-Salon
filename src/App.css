@@ -1,0 +1,45 @@
+.brand-container {
+  display: flex;
+  gap: 15px;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 12px;
+  align-items: center;
+  width: fit-content;
+  margin-left: 14rem;
+}
+
+.brand {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.tooltip {
+  visibility: hidden;
+  background-color: pink;
+  color: black;
+  text-align: center;
+  border-radius: 8px;
+  padding: 4px 8px;
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 1;
+  font-size: 14px;
+  transition: 0.3s;
+  opacity: 0;
+}
+
+.brand:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
